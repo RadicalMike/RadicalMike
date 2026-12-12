@@ -6,6 +6,8 @@
 
 **Desenvolvedor Python | Sites, Sistemas Web e Automação de Dados**
 
+`LEARN TO HACK. LEARN TO PROTECT.`
+
 </div>
 
 ---
